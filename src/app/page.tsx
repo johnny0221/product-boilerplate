@@ -17,7 +17,7 @@ export default function Home() {
   return (
     <main className="mx-auto max-w-xl px-5 py-20 sm:py-32">
       <p className="font-mono text-xs tracking-widest text-emerald-800 uppercase">
-        Product starter
+        Product start
       </p>
       <h1 className="mt-3 text-4xl font-semibold tracking-tight">Launch checklist</h1>
       <section aria-label="Sample checklist" className="mt-8 rounded-2xl bg-white p-6 shadow-sm">
