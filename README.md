@@ -31,7 +31,7 @@ Local development uses `DATA_SOURCE=demo` by default and needs no database crede
 
 `.github/workflows/deploy.yml` runs lint, formatting checks, tests and a build for pull requests and pushes to `main`. Only a passing push to `main` can apply pending Supabase migrations and then deploy to Vercel. A migration failure blocks deployment.
 
-1. Create one Supabase project and one Vercel project. In Vercel's **Production** settings, set `DATA_SOURCE=supabase`, `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` from the Supabase project. Use the Next.js preset and Node.js 24, and leave Vercel Git auto-deploys disconnected so they can't bypass migrations.
+1. Create one Supabase project and one Vercel project. In Vercel's **Production** settings, set `DATA_SOURCE=supabase`, `SUPABASE_URL` and `SUPABASE_PUBLISHABLE_KEY` from the Supabase project. Use Node.js 24 and leave Vercel Git auto-deploys disconnected so they can't bypass migrations. `vercel.json` selects the Next.js preset. Keep the Root Directory at the repository root and disable any Output Directory override (`public` is not the Next.js build output).
 2. Create a GitHub environment named `production`, restrict deployments to `main`, and configure these settings:
 
    | Name                | Type     | Value                                                                                                                                                                                                                                                    |
