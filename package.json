@@ -9,7 +9,7 @@
     "lint": "oxlint --deny-warnings",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
-    "test": "tsx --test tests/*.test.ts",
+    "test": "tsx --conditions=react-server --test tests/*.test.ts",
     "test:e2e": "playwright test",
     "check": "pnpm lint && pnpm format:check && pnpm test && pnpm build"
   },

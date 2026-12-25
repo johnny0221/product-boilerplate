@@ -20,7 +20,9 @@ Create a **Traditional Web** application in Logto Cloud. For local development r
 Copy the five `LOGTO_*` entries from `.env.example` into `.env.local`. Use the tenant endpoint, app ID and app secret from **Endpoints & Credentials**. Replace any one-hour MCP secret with a long-lived development secret. Generate a separate cookie secret with `openssl rand -hex 32`. Never expose secrets through `NEXT_PUBLIC_*`. Restart Next after changes. For deployment, register matching HTTPS URLs and use separate credentials.
 
 - Sign in on the home page, visit **My account** and sign out there. The hosted flow receives the current language. The SDK handles OAuth state, PKCE and the encrypted session cookie.
-- In server pages call `requireUser()` from `@/auth/session` (see `/account`). In APIs check `getCurrentUser()` independently and return 401 if absent (see `/api/me`). Only the ID and display name are returned. Expired ID tokens require signing in again.
+- In server pages call `requireUser()` from `@/auth/session` (see `/account`). For optional sessions use `getCurrentUser()`. Expired ID tokens require signing in again.
+- In API routes use `withAuth` from `@/auth/withAuth` (see `/api/me`). It returns 401 before calling the handler without a session. For dynamic routes use `withAuth<{ id: string }>(async (request, { user, params }) => { ... })` and await `params`. Check permissions and ownership separately.
+- Client Components can call `useAuth()` from `@/auth/useAuth` inside `Providers`. It returns `user` (ID and nullable name), `isAuthenticated`, `isLoading`, `isError`, `refetch`, `signIn` and `signOut`. A 401 means signed out; other failures set `isError`. Sign-in uses the active locale; sign-out clears the query cache. Use this hook for UI, never as an authorization check.
 - Missing configuration hides sign-in and keeps protected resources locked. The sample checklist remains public. Authentication does not grant database access.
 
 ## Languages
@@ -72,6 +74,11 @@ Follow the checklist example. Keep dependencies pointing in one direction:
 
 Local development uses `DATA_SOURCE=demo` by default and needs no database credentials. Production uses Supabase. The sample table is **publicly readable** with row-level security and no anonymous writes. Don't put private data in it.
 
+Use modern keys from **Supabase → Project Settings → API Keys** in `.env.local` or server environment settings. Both clients are server-only and reject legacy JWT keys.
+
+- `createPublicClient()` from `@/lib/supabase/public` uses `SUPABASE_PUBLISHABLE_KEY` (`sb_publishable_...`). The checklist uses this client and remains subject to RLS.
+- `createAdminClient()` from `@/lib/supabase/admin` requires `SUPABASE_SECRET_KEY` (`sb_secret_...`) only when called. It **bypasses RLS**. For private requests, verify the Logto session, authorize the operation and scope reads and writes to the verified user, never a caller-supplied owner ID. Keep RLS enabled and restrict direct grants on private tables. Never expose this key through `NEXT_PUBLIC_*` or browser code.
+
 ## Deploy with GitHub Actions
 
 `.github/workflows/deploy.yml` runs lint, formatting checks, tests and a build for pull requests and pushes to `main`. Only a passing push to `main` can apply pending Supabase migrations and then deploy to Vercel. A migration failure blocks deployment.
@@ -86,7 +93,7 @@ Local development uses `DATA_SOURCE=demo` by default and needs no database crede
    | `VERCEL_ORG_ID`     | Variable | Vercel team ID.                                                                                                                                                                                                                                          |
    | `VERCEL_PROJECT_ID` | Variable | ID of the matching Vercel project.                                                                                                                                                                                                                       |
 
-   Keep `SUPABASE_DB_URL` in GitHub only. The app uses the publishable key, not the migration credential.
+   Keep `SUPABASE_DB_URL` in GitHub only. The app uses API keys, not the migration credential.
 
 3. Before the first deploy, check whether you already ran the initial SQL manually (see below). Then push or merge to `main`. After deployment, verify `/api/checklist` returns six sample tasks, three completed, on an unchanged database. Supabase skips migrations already recorded in the database.
 

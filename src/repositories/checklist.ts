@@ -1,4 +1,4 @@
-import { createClient } from "@supabase/supabase-js";
+import { createPublicClient } from "@/lib/supabase/public";
 
 type Task = { id: number; title: string; done: boolean };
 
@@ -13,11 +13,7 @@ export async function listTasks(): Promise<Task[]> {
   }
   if (source !== "supabase") throw new Error("Unknown DATA_SOURCE");
 
-  const url = process.env.SUPABASE_URL;
-  const key = process.env.SUPABASE_PUBLISHABLE_KEY;
-  if (!url || !key) throw new Error("Missing Supabase configuration");
-
-  const db = createClient(url, key, { auth: { persistSession: false } });
+  const db = createPublicClient();
   const { data, error } = await db.from("launch_tasks").select("id,title,done").order("id");
   if (error) throw error;
   return data;
