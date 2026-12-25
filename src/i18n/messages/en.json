@@ -3,6 +3,14 @@
     "language": "Language",
     "title": "Product starter"
   },
+  "Auth": {
+    "account": "My account",
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "home": "Back home",
+    "userId": "User ID",
+    "failed": "Sign-in was not completed. Please try again."
+  },
   "Home": {
     "kit": "Explore the UI kit",
     "heading": "Launch checklist",

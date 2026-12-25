@@ -3,6 +3,14 @@
     "language": "語言",
     "title": "產品開發範本"
   },
+  "Auth": {
+    "account": "我的帳戶",
+    "signIn": "登入",
+    "signOut": "登出",
+    "home": "回首頁",
+    "userId": "使用者 ID",
+    "failed": "登入未完成，請再試一次。"
+  },
   "Home": {
     "kit": "瀏覽元件庫",
     "heading": "上線檢查清單",

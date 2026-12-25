@@ -13,6 +13,16 @@ pnpm dev
 
 Open http://localhost:3000 or `curl http://localhost:3000/api/checklist`. Run `pnpm format` to apply Oxfmt and `pnpm check` for Oxlint, formatting checks, tests and a production build with type checking. `pnpm start` serves the built app.
 
+## Authentication (optional)
+
+Create a **Traditional Web** application in Logto Cloud. For local development register `http://localhost:3000/callback` as the redirect URI and `http://localhost:3000` as the post-sign-out URI. Do not prefix the callback with a locale.
+
+Copy the five `LOGTO_*` entries from `.env.example` into `.env.local`. Use the tenant endpoint, app ID and app secret from **Endpoints & Credentials**. Replace any one-hour MCP secret with a long-lived development secret. Generate a separate cookie secret with `openssl rand -hex 32`. Never expose secrets through `NEXT_PUBLIC_*`. Restart Next after changes. For deployment, register matching HTTPS URLs and use separate credentials.
+
+- Sign in on the home page, visit **My account** and sign out there. The hosted flow receives the current language. The SDK handles OAuth state, PKCE and the encrypted session cookie.
+- In server pages call `requireUser()` from `@/auth/session` (see `/account`). In APIs check `getCurrentUser()` independently and return 401 if absent (see `/api/me`). Only the ID and display name are returned. Expired ID tokens require signing in again.
+- Missing configuration hides sign-in and keeps protected resources locked. The sample checklist remains public. Authentication does not grant database access.
+
 ## Languages
 
 `next-intl` loads local JSON from `src/i18n/messages/`. Traditional Chinese (`zh-TW`) uses `/` and `/ui-kit`; English uses `/en` and `/en/ui-kit`. On unprefixed requests a saved language choice takes precedence over the browser language, with Traditional Chinese as the fallback. Use the language menu to switch back. The `NEXT_LOCALE` cookie lasts for the browser session by default.
