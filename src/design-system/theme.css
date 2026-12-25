@@ -1,0 +1,78 @@
+/* Shared defaults. A project preset can override any token. */
+@theme {
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-lg--line-height: 1.6;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.5rem;
+  --spacing: 0.25rem;
+  --spacing-control: 3rem;
+  --spacing-card: 1.25rem;
+  --spacing-section: 2.5rem;
+  --spacing-page: 1.25rem;
+  --spacing-desktop: 2.5rem;
+  --spacing-grid: 1rem;
+  --spacing-icon-inline: 1rem;
+  --spacing-icon-control: 1.25rem;
+  --spacing-icon-nav: 1.5rem;
+  --spacing-icon-feature: 2rem;
+  --spacing-icon-empty: 3rem;
+  --radius-control: 0.75rem;
+  --radius-card: 1.25rem;
+  --radius-image: 1rem;
+  --radius-choice: 0.3125rem;
+  --radius-pill: 9999px;
+  --motion-fast: 150ms;
+  --motion-normal: 200ms;
+  --motion-slow: 250ms;
+  --default-transition-duration: var(--motion-normal);
+  --ease-gentle: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+:root {
+  color-scheme: light dark;
+}
+[data-mode="light"] {
+  color-scheme: light;
+}
+[data-mode="dark"] {
+  color-scheme: dark;
+}
+@layer base {
+  body {
+    @apply bg-canvas text-ink antialiased;
+    overflow-wrap: anywhere;
+  }
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply font-heading font-extrabold;
+    font-synthesis: none;
+  }
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-focus;
+  }
+  button:not(:disabled),
+  summary,
+  [role="option"] {
+    cursor: pointer;
+  }
+  :disabled {
+    cursor: not-allowed;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      transition-duration: 0s !important;
+      animation: none !important;
+    }
+  }
+}

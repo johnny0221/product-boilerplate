@@ -13,11 +13,46 @@ pnpm dev
 
 Open http://localhost:3000 or `curl http://localhost:3000/api/checklist`. Run `pnpm format` to apply Oxfmt and `pnpm check` for Oxlint, formatting checks, tests and a production build with type checking. `pnpm start` serves the built app.
 
+## Languages
+
+`next-intl` loads local JSON from `src/i18n/messages/`. Traditional Chinese (`zh-TW`) uses `/` and `/ui-kit`; English uses `/en` and `/en/ui-kit`. On unprefixed requests a saved language choice takes precedence over the browser language, with Traditional Chinese as the fallback. Use the language menu to switch back. The `NEXT_LOCALE` cookie lasts for the browser session by default.
+
+- Configure locales, names and the default in `src/i18n/routing.ts`. To add a language, copy `en.json` to `<locale>.json`, translate the values and register the locale and its native name. Keep message keys and ICU placeholders consistent. English defines the TypeScript keys.
+- Put pages under `src/app/[locale]/`. Use `useTranslations("Home")` from `next-intl` in client components or `await getTranslations("Home")` from `next-intl/server` in async server components. Use `Link` and `useRouter` from `@/i18n/navigation` with unprefixed paths.
+- `src/proxy.ts` excludes APIs, Next.js internals and paths containing dots. API data stays unchanged; the checklist translates only known starter titles.
+
+## UI kit
+
+Open `/ui-kit` for interactive examples of all 16 components, including a client-only form (no persistence). See [DESIGN.md](DESIGN.md) for the Pen source and conventions.
+
+### Change the project theme
+
+1. Copy `src/design-system/themes/cozy.css` to `src/design-system/themes/my-brand.css`. Keep the token names. Change the first color in each `light-dark()` pair for light mode and the second for dark mode. Check foreground and background contrast together.
+2. Replace the font imports and `--font-sans` / `--font-heading` stacks in that copy. Install the corresponding Fontsource packages with pnpm, or remove the imports for system fonts. Include Traditional Chinese fallbacks when appropriate.
+3. In `src/app/globals.css`, replace **only** the last import with `@import "../design-system/themes/my-brand.css";`. Visit `/ui-kit` and check both modes. No component edits required.
+
+For example, change these entries inside the copied preset’s `@theme` block:
+
+```css
+--color-primary: light-dark(#2455be, #a8c5ff);
+--color-on-primary: light-dark(#ffffff, #101c35);
+--font-sans: system-ui, "PingFang TC", sans-serif;
+--font-heading: Georgia, "Songti TC", serif;
+```
+
+Shared typography sizes, spacing, radii and motion live in `src/design-system/theme.css`. Override any of them in the preset. Mode follows the OS unless you set `data-mode="light"` or `data-mode="dark"` on `<html>` (including portals).
+
+### Use the components
+
+- **Components:** Each component lives in `src/components/<Name>/index.tsx`. Use named imports, e.g. `import { Button } from "@/components/Button"`. Stepper uses a zero-based `current`; Rating uses 0 for unrated. Card and Modal take `children` and `actions` slots. Provide localized labels, including `closeLabel`, `removeLabel` and `starLabel` where needed.
+- **Forms:** `useAppForm` from `@/components/Form` adds `field.Input` and `field.Select` for string fields inside `form.AppField`. Use `form.Field` to bind booleans and other values. See [the working example](src/app/%5Blocale%5D/ui-kit/page.tsx) for validation, submission, and TanStack Table column definitions.
+- **Browser tests:** Reserve `tests/e2e/` for business workflows, not standalone UI kit or i18n checks. Once you add a workflow, run `pnpm exec playwright install chromium --only-shell` once, then `pnpm test:e2e` separately from `pnpm check`. Playwright starts or reuses a local server at `http://localhost:3000`. Use `localhost` rather than explicitly binding Next to `127.0.0.1` to avoid a locale rewrite loop. Prefer accessible roles and labels. All components accept `data-testid`; fields put it on the control or group, Modal on the dialog, and Table on the table. Supply `getRowId` for stable `data-row-id` selectors.
+
 ## Add a feature
 
 Follow the checklist example. Keep dependencies pointing in one direction:
 
-1. `src/app/page.tsx`: render the result of `useChecklistQuery()`. Keep queries in `src/domains/<domain>/use<Resource>Query.ts`, not in pages or components. For example, `src/domains/checklist/useChecklistQuery.ts` owns the query key, Axios request, cancellation signal and retry policy. `src/app/providers.tsx` owns the query client.
+1. `src/components/Checklist/index.tsx`: render the result of `useChecklistQuery()`. Keep queries in `src/domains/<domain>/use<Resource>Query.ts`, not in pages or components. For example, `src/domains/checklist/useChecklistQuery.ts` owns the query key, Axios request, cancellation signal and retry policy. `src/app/providers.tsx` owns the query client.
 2. `src/app/api/checklist/route.ts`: controllers handle HTTP, validate inputs and call services. Don't call repositories from routes.
 3. `src/services/checklist.ts`: business rules and response shape. Client components may import **types only** from this layer.
 4. `src/repositories/checklist.ts`: database queries and data-source selection. Keep database credentials and SDK imports here.

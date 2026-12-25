@@ -1,0 +1,25 @@
+@import "@fontsource-variable/nunito";
+@import "@fontsource-variable/nunito-sans";
+@import "@fontsource-variable/noto-sans-tc";
+@import "@fontsource/huninn";
+
+/* Project preset. Each pair is Light, Warm Dark. */
+@theme {
+  --color-canvas: light-dark(#fffaf0, #1c1410);
+  --color-surface: light-dark(#fff, #2a1e18);
+  --color-raised: light-dark(#fff3eb, #382820);
+  --color-primary: light-dark(#ff7939, #ff905c);
+  --color-on-primary: #2c1810;
+  --color-secondary: light-dark(#ffd166, #ffda85);
+  --color-ink: light-dark(#2c1810, #fff5eb);
+  --color-muted: light-dark(#6b5344, #d4bbaa);
+  --color-divider: light-dark(#e8ddd4, #503b30);
+  --color-success: light-dark(#4a7c59, #86c995);
+  --color-error: light-dark(#d64535, #ff8275);
+  --color-focus: light-dark(#a6390b, #ffab80);
+  --color-thumb: #fff;
+  --color-scrim: #1c141080;
+  --shadow-panel: 0 6px 24px light-dark(#44231114, #10090452);
+  --font-sans: "Nunito Sans Variable", "Noto Sans TC Variable", sans-serif;
+  --font-heading: "Nunito Variable", Huninn, sans-serif;
+}

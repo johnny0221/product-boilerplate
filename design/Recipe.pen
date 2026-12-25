@@ -1,0 +1,1684 @@
+{
+  "version": "2.28",
+  "children": [
+    {
+      "type": "page",
+      "id": "page",
+      "name": "Recipe detail",
+      "children": [
+        {
+          "type": "frame",
+          "id": "ptxpd",
+          "x": 0,
+          "y": 0,
+          "name": "Tomato penne · Light",
+          "theme": {
+            "mode": "Light"
+          },
+          "width": 1200,
+          "height": 992,
+          "fill": "$canvas",
+          "layout": "none",
+          "children": [
+            {
+              "type": "icon",
+              "id": "RHLLA",
+              "x": 40,
+              "y": 26,
+              "name": "cooking-pot",
+              "width": 32,
+              "height": 32,
+              "library": "phosphor",
+              "icon": "cooking-pot",
+              "fill": "$text"
+            },
+            {
+              "type": "text",
+              "id": "CdMfC",
+              "x": 84,
+              "y": 26,
+              "name": "Cozy Kitchen",
+              "fill": "$text",
+              "fontFamily": "$font-heading",
+              "fontSize": "$type-h2",
+              "fontWeight": "800",
+              "content": "Cozy Kitchen"
+            },
+            {
+              "type": "text",
+              "id": "mwOTb",
+              "x": 928,
+              "y": 34,
+              "name": "My recipes",
+              "fill": "$muted",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-small",
+              "fontWeight": "600",
+              "content": "My recipes"
+            },
+            {
+              "type": "icon",
+              "id": "yNefU",
+              "x": 1040,
+              "y": 32,
+              "name": "bookmark-simple",
+              "width": 20,
+              "height": 20,
+              "library": "phosphor",
+              "icon": "bookmark-simple",
+              "fill": "$text"
+            },
+            {
+              "type": "text",
+              "id": "xMDnH",
+              "x": 1068,
+              "y": 34,
+              "name": "Saved",
+              "fill": "$muted",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-small",
+              "fontWeight": "600",
+              "content": "Saved"
+            },
+            {
+              "type": "frame",
+              "id": "ocgPj",
+              "x": 40,
+              "y": 88,
+              "name": "Divider",
+              "width": 1120,
+              "height": 1,
+              "fill": "$border",
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "UjvUE",
+              "x": 40,
+              "y": 128,
+              "name": "Penne in tomato sauce",
+              "width": 510,
+              "height": 460,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "tomato-penne.jpg",
+                "mode": "cover"
+              },
+              "cornerRadius": "$radius-image",
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "Dkb2C",
+              "x": 604,
+              "y": 150,
+              "name": "Recipe overview",
+              "width": 556,
+              "height": 420,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "k683NS",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Tomato penne",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": "$type-display",
+                  "fontWeight": "800",
+                  "content": "Tomato penne"
+                },
+                {
+                  "type": "text",
+                  "id": "vVeyT",
+                  "x": 0,
+                  "y": 60,
+                  "name": "番茄筆管麵",
+                  "fill": "$muted",
+                  "fontFamily": "$font-heading-tc",
+                  "fontSize": "$type-h2",
+                  "fontWeight": "400",
+                  "content": "番茄筆管麵"
+                },
+                {
+                  "type": "text",
+                  "id": "eiIhY",
+                  "x": 0,
+                  "y": 126,
+                  "name": "A quick weeknight pasta with a garlicky tomato sauce and a generous shower of Parmesan.",
+                  "width": 495,
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-reading",
+                  "fontWeight": "400",
+                  "lineHeight": "$reading-leading",
+                  "content": "A quick weeknight pasta with a garlicky tomato sauce and a generous shower of Parmesan.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "icon",
+                  "id": "F8NKbT",
+                  "x": 0,
+                  "y": 222,
+                  "name": "clock",
+                  "width": 20,
+                  "height": 20,
+                  "library": "phosphor",
+                  "icon": "clock",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "r4Sswu",
+                  "x": 28,
+                  "y": 222,
+                  "name": "20 min",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-small",
+                  "fontWeight": "700",
+                  "content": "20 min"
+                },
+                {
+                  "type": "icon",
+                  "id": "dl0zx",
+                  "x": 148,
+                  "y": 222,
+                  "name": "users",
+                  "width": 20,
+                  "height": 20,
+                  "library": "phosphor",
+                  "icon": "users",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "FuPod",
+                  "x": 176,
+                  "y": 222,
+                  "name": "2 servings",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-small",
+                  "fontWeight": "700",
+                  "content": "2 servings"
+                },
+                {
+                  "type": "icon",
+                  "id": "g5WGYH",
+                  "x": 296,
+                  "y": 222,
+                  "name": "cooking-pot",
+                  "width": 20,
+                  "height": 20,
+                  "library": "phosphor",
+                  "icon": "cooking-pot",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "IH0qv",
+                  "x": 324,
+                  "y": 222,
+                  "name": "Easy",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-small",
+                  "fontWeight": "700",
+                  "content": "Easy"
+                },
+                {
+                  "type": "frame",
+                  "id": "H2p9C",
+                  "x": 0,
+                  "y": 310,
+                  "name": "Action / Primary",
+                  "width": 194,
+                  "height": 48,
+                  "fill": "$primary",
+                  "cornerRadius": "$radius-control",
+                  "reusable": true,
+                  "gap": 10,
+                  "justifyContent": "center",
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "text",
+                      "id": "TxSLY",
+                      "name": "Start cooking",
+                      "fill": "$on-primary",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$type-body",
+                      "fontWeight": "800",
+                      "content": "Start cooking"
+                    },
+                    {
+                      "type": "icon",
+                      "id": "nrkVJ",
+                      "name": "arrow-right",
+                      "width": 20,
+                      "height": 20,
+                      "library": "phosphor",
+                      "icon": "arrow-right",
+                      "fill": "$on-primary"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "r9Ttob",
+                  "x": 212,
+                  "y": 310,
+                  "name": "Save recipe",
+                  "width": 129,
+                  "height": 48,
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-control",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "tiCVC",
+                      "x": 24,
+                      "y": 14,
+                      "name": "heart",
+                      "width": 20,
+                      "height": 20,
+                      "library": "phosphor",
+                      "icon": "heart",
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "text",
+                      "id": "St02r",
+                      "x": 56,
+                      "y": 13,
+                      "name": "Save",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$type-body",
+                      "fontWeight": "700",
+                      "content": "Save"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "U9Aqs",
+              "x": 40,
+              "y": 628,
+              "name": "Ingredients",
+              "width": 510,
+              "height": 324,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "$shadow",
+                "offset": {
+                  "x": 0,
+                  "y": "$shadow-y"
+                },
+                "blur": "$shadow-blur"
+              },
+              "fill": "$surface",
+              "cornerRadius": "$radius-card",
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "DzBB8",
+                  "x": 20,
+                  "y": 18,
+                  "name": "Ingredients",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": "$type-h2",
+                  "fontWeight": "800",
+                  "content": "Ingredients"
+                },
+                {
+                  "type": "text",
+                  "id": "ZpQKR",
+                  "x": 411,
+                  "y": 26,
+                  "name": "2 servings",
+                  "fill": "$muted",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-small",
+                  "fontWeight": "600",
+                  "content": "2 servings"
+                },
+                {
+                  "type": "frame",
+                  "id": "qFw2l",
+                  "x": 20,
+                  "y": 64,
+                  "name": "Recipe / Ingredient",
+                  "width": 470,
+                  "height": 48,
+                  "reusable": true,
+                  "gap": 12,
+                  "alignItems": "center",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "nVMnZ",
+                      "name": "circle",
+                      "width": 20,
+                      "height": 20,
+                      "library": "phosphor",
+                      "icon": "circle",
+                      "fill": "$muted"
+                    },
+                    {
+                      "type": "text",
+                      "id": "N64q4a",
+                      "name": "Penne",
+                      "width": "fill_container",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$type-body",
+                      "fontWeight": "600",
+                      "content": "Penne",
+                      "textGrowth": "fixed-width"
+                    },
+                    {
+                      "type": "text",
+                      "id": "U1UZj",
+                      "name": "180 g",
+                      "fill": "$muted",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$type-body",
+                      "fontWeight": "600",
+                      "content": "180 g"
+                    }
+                  ]
+                },
+                {
+                  "type": "frame",
+                  "id": "h84ylp",
+                  "x": 20,
+                  "y": 112,
+                  "name": "Divider",
+                  "width": 470,
+                  "height": 1,
+                  "fill": "$border",
+                  "layout": "none"
+                },
+                {
+                  "id": "xmw3q",
+                  "type": "ref",
+                  "ref": "qFw2l",
+                  "x": 20,
+                  "y": 112,
+                  "width": 470,
+                  "height": 48,
+                  "name": "Crushed tomatoes",
+                  "descendants": {
+                    "N64q4a": {
+                      "content": "Crushed tomatoes"
+                    },
+                    "U1UZj": {
+                      "content": "240 g"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "iLG9I",
+                  "x": 20,
+                  "y": 160,
+                  "name": "Divider",
+                  "width": 470,
+                  "height": 1,
+                  "fill": "$border",
+                  "layout": "none"
+                },
+                {
+                  "id": "VN5ev",
+                  "type": "ref",
+                  "ref": "qFw2l",
+                  "x": 20,
+                  "y": 160,
+                  "width": 470,
+                  "height": 48,
+                  "name": "Garlic, sliced",
+                  "descendants": {
+                    "N64q4a": {
+                      "content": "Garlic, sliced"
+                    },
+                    "U1UZj": {
+                      "content": "2 cloves"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "QjPn4",
+                  "x": 20,
+                  "y": 208,
+                  "name": "Divider",
+                  "width": 470,
+                  "height": 1,
+                  "fill": "$border",
+                  "layout": "none"
+                },
+                {
+                  "id": "HKoyN",
+                  "type": "ref",
+                  "ref": "qFw2l",
+                  "x": 20,
+                  "y": 208,
+                  "width": 470,
+                  "height": 48,
+                  "name": "Olive oil",
+                  "descendants": {
+                    "N64q4a": {
+                      "content": "Olive oil"
+                    },
+                    "U1UZj": {
+                      "content": "1 tbsp"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "hPPZQ",
+                  "x": 20,
+                  "y": 256,
+                  "name": "Divider",
+                  "width": 470,
+                  "height": 1,
+                  "fill": "$border",
+                  "layout": "none"
+                },
+                {
+                  "id": "HB1MA",
+                  "type": "ref",
+                  "ref": "qFw2l",
+                  "x": 20,
+                  "y": 256,
+                  "width": 470,
+                  "height": 48,
+                  "name": "Parmesan, grated",
+                  "descendants": {
+                    "N64q4a": {
+                      "content": "Parmesan, grated"
+                    },
+                    "U1UZj": {
+                      "content": "20 g"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "SWprW",
+              "x": 604,
+              "y": 640,
+              "name": "How to make it",
+              "fill": "$text",
+              "fontFamily": "$font-heading",
+              "fontSize": "$type-h2",
+              "fontWeight": "800",
+              "content": "How to make it"
+            },
+            {
+              "type": "frame",
+              "id": "nKzNt",
+              "x": 604,
+              "y": 700,
+              "name": "Step 1",
+              "width": 32,
+              "height": 32,
+              "fill": "$secondary",
+              "cornerRadius": 16,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "zVU7o",
+                  "name": "1",
+                  "fill": "$on-primary",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-body",
+                  "fontWeight": "800",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "oXVcU",
+              "x": 652,
+              "y": 699,
+              "name": "Cook the penne in salted water until al dente. Reserve 60 ml of pasta water, then drain.",
+              "width": 498,
+              "fill": "$text",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-reading",
+              "fontWeight": "400",
+              "lineHeight": "$reading-leading",
+              "content": "Cook the penne in salted water until al dente. Reserve 60 ml of pasta water, then drain.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "hhpFo",
+              "x": 604,
+              "y": 778,
+              "name": "Step 2",
+              "width": 32,
+              "height": 32,
+              "fill": "$secondary",
+              "cornerRadius": 16,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "quZJk",
+                  "name": "2",
+                  "fill": "$on-primary",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-body",
+                  "fontWeight": "800",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "LcBLu",
+              "x": 652,
+              "y": 777,
+              "name": "Warm the garlic in olive oil for 1 minute. Add the tomatoes and simmer for 10 minutes.",
+              "width": 498,
+              "fill": "$text",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-reading",
+              "fontWeight": "400",
+              "lineHeight": "$reading-leading",
+              "content": "Warm the garlic in olive oil for 1 minute. Add the tomatoes and simmer for 10 minutes.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "O2ujaN",
+              "x": 604,
+              "y": 856,
+              "name": "Step 3",
+              "width": 32,
+              "height": 32,
+              "fill": "$secondary",
+              "cornerRadius": 16,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "PpF6F",
+                  "name": "3",
+                  "fill": "$on-primary",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-body",
+                  "fontWeight": "800",
+                  "content": "3"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "GFv0O",
+              "x": 652,
+              "y": 855,
+              "name": "Toss the penne with the sauce and a splash of pasta water. Finish with Parmesan.",
+              "width": 498,
+              "fill": "$text",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-reading",
+              "fontWeight": "400",
+              "lineHeight": "$reading-leading",
+              "content": "Toss the penne with the sauce and a splash of pasta water. Finish with Parmesan.",
+              "textGrowth": "fixed-width"
+            }
+          ]
+        },
+        {
+          "type": "frame",
+          "id": "P3fBc6",
+          "x": 1256,
+          "y": 0,
+          "name": "Tomato penne · Warm Dark",
+          "theme": {
+            "mode": "Warm Dark"
+          },
+          "width": 1200,
+          "height": 992,
+          "fill": "$canvas",
+          "layout": "none",
+          "children": [
+            {
+              "type": "icon",
+              "id": "Q9k1E",
+              "x": 40,
+              "y": 26,
+              "name": "cooking-pot",
+              "width": 32,
+              "height": 32,
+              "library": "phosphor",
+              "icon": "cooking-pot",
+              "fill": "$text"
+            },
+            {
+              "type": "text",
+              "id": "hEoPT",
+              "x": 84,
+              "y": 26,
+              "name": "Cozy Kitchen",
+              "fill": "$text",
+              "fontFamily": "$font-heading",
+              "fontSize": "$type-h2",
+              "fontWeight": "800",
+              "content": "Cozy Kitchen"
+            },
+            {
+              "type": "text",
+              "id": "UeyCD",
+              "x": 928,
+              "y": 34,
+              "name": "My recipes",
+              "fill": "$muted",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-small",
+              "fontWeight": "600",
+              "content": "My recipes"
+            },
+            {
+              "type": "icon",
+              "id": "Lh1Up",
+              "x": 1040,
+              "y": 32,
+              "name": "bookmark-simple",
+              "width": 20,
+              "height": 20,
+              "library": "phosphor",
+              "icon": "bookmark-simple",
+              "fill": "$text"
+            },
+            {
+              "type": "text",
+              "id": "yTEJJ",
+              "x": 1068,
+              "y": 34,
+              "name": "Saved",
+              "fill": "$muted",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-small",
+              "fontWeight": "600",
+              "content": "Saved"
+            },
+            {
+              "type": "frame",
+              "id": "j3TGCU",
+              "x": 40,
+              "y": 88,
+              "name": "Divider",
+              "width": 1120,
+              "height": 1,
+              "fill": "$border",
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "MHOzx",
+              "x": 40,
+              "y": 128,
+              "name": "Penne in tomato sauce",
+              "width": 510,
+              "height": 460,
+              "fill": {
+                "type": "image",
+                "enabled": true,
+                "url": "tomato-penne.jpg",
+                "mode": "cover"
+              },
+              "cornerRadius": "$radius-image",
+              "layout": "none"
+            },
+            {
+              "type": "frame",
+              "id": "OCncV",
+              "x": 604,
+              "y": 150,
+              "name": "Recipe overview",
+              "width": 556,
+              "height": 420,
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "lOwDl",
+                  "x": 0,
+                  "y": 0,
+                  "name": "Tomato penne",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": "$type-display",
+                  "fontWeight": "800",
+                  "content": "Tomato penne"
+                },
+                {
+                  "type": "text",
+                  "id": "E9KLt",
+                  "x": 0,
+                  "y": 60,
+                  "name": "番茄筆管麵",
+                  "fill": "$muted",
+                  "fontFamily": "$font-heading-tc",
+                  "fontSize": "$type-h2",
+                  "fontWeight": "400",
+                  "content": "番茄筆管麵"
+                },
+                {
+                  "type": "text",
+                  "id": "lJtVB",
+                  "x": 0,
+                  "y": 126,
+                  "name": "A quick weeknight pasta with a garlicky tomato sauce and a generous shower of Parmesan.",
+                  "width": 495,
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-reading",
+                  "fontWeight": "400",
+                  "lineHeight": "$reading-leading",
+                  "content": "A quick weeknight pasta with a garlicky tomato sauce and a generous shower of Parmesan.",
+                  "textGrowth": "fixed-width"
+                },
+                {
+                  "type": "icon",
+                  "id": "a4gKHO",
+                  "x": 0,
+                  "y": 222,
+                  "name": "clock",
+                  "width": 20,
+                  "height": 20,
+                  "library": "phosphor",
+                  "icon": "clock",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "rXQvU",
+                  "x": 28,
+                  "y": 222,
+                  "name": "20 min",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-small",
+                  "fontWeight": "700",
+                  "content": "20 min"
+                },
+                {
+                  "type": "icon",
+                  "id": "u6BlQ",
+                  "x": 148,
+                  "y": 222,
+                  "name": "users",
+                  "width": 20,
+                  "height": 20,
+                  "library": "phosphor",
+                  "icon": "users",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "Jvzuy",
+                  "x": 176,
+                  "y": 222,
+                  "name": "2 servings",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-small",
+                  "fontWeight": "700",
+                  "content": "2 servings"
+                },
+                {
+                  "type": "icon",
+                  "id": "I4l29i",
+                  "x": 296,
+                  "y": 222,
+                  "name": "cooking-pot",
+                  "width": 20,
+                  "height": 20,
+                  "library": "phosphor",
+                  "icon": "cooking-pot",
+                  "fill": "$text"
+                },
+                {
+                  "type": "text",
+                  "id": "IiSQg",
+                  "x": 324,
+                  "y": 222,
+                  "name": "Easy",
+                  "fill": "$text",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-small",
+                  "fontWeight": "700",
+                  "content": "Easy"
+                }
+              ]
+            },
+            {
+              "type": "frame",
+              "id": "SABTp",
+              "x": 40,
+              "y": 628,
+              "name": "Ingredients",
+              "width": 510,
+              "height": 324,
+              "effect": {
+                "type": "shadow",
+                "shadowType": "outer",
+                "color": "$shadow",
+                "offset": {
+                  "x": 0,
+                  "y": "$shadow-y"
+                },
+                "blur": "$shadow-blur"
+              },
+              "fill": "$surface",
+              "cornerRadius": "$radius-card",
+              "layout": "none",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "R0xbzk",
+                  "x": 20,
+                  "y": 18,
+                  "name": "Ingredients",
+                  "fill": "$text",
+                  "fontFamily": "$font-heading",
+                  "fontSize": "$type-h2",
+                  "fontWeight": "800",
+                  "content": "Ingredients"
+                },
+                {
+                  "type": "text",
+                  "id": "dMSS6",
+                  "x": 411,
+                  "y": 26,
+                  "name": "2 servings",
+                  "fill": "$muted",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-small",
+                  "fontWeight": "600",
+                  "content": "2 servings"
+                },
+                {
+                  "id": "R2O4XW",
+                  "type": "ref",
+                  "ref": "qFw2l"
+                },
+                {
+                  "type": "frame",
+                  "id": "dLgbz",
+                  "x": 20,
+                  "y": 112,
+                  "name": "Divider",
+                  "width": 470,
+                  "height": 1,
+                  "fill": "$border",
+                  "layout": "none"
+                },
+                {
+                  "id": "jWwHq",
+                  "type": "ref",
+                  "ref": "qFw2l",
+                  "name": "Crushed tomatoes",
+                  "width": 470,
+                  "height": 48,
+                  "x": 20,
+                  "y": 112,
+                  "descendants": {
+                    "N64q4a": {
+                      "content": "Crushed tomatoes"
+                    },
+                    "U1UZj": {
+                      "content": "240 g"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "I2k9P",
+                  "x": 20,
+                  "y": 160,
+                  "name": "Divider",
+                  "width": 470,
+                  "height": 1,
+                  "fill": "$border",
+                  "layout": "none"
+                },
+                {
+                  "id": "v1tFPu",
+                  "type": "ref",
+                  "ref": "qFw2l",
+                  "name": "Garlic, sliced",
+                  "width": 470,
+                  "height": 48,
+                  "x": 20,
+                  "y": 160,
+                  "descendants": {
+                    "N64q4a": {
+                      "content": "Garlic, sliced"
+                    },
+                    "U1UZj": {
+                      "content": "2 cloves"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "b0SE3c",
+                  "x": 20,
+                  "y": 208,
+                  "name": "Divider",
+                  "width": 470,
+                  "height": 1,
+                  "fill": "$border",
+                  "layout": "none"
+                },
+                {
+                  "id": "jOm8y",
+                  "type": "ref",
+                  "ref": "qFw2l",
+                  "name": "Olive oil",
+                  "width": 470,
+                  "height": 48,
+                  "x": 20,
+                  "y": 208,
+                  "descendants": {
+                    "N64q4a": {
+                      "content": "Olive oil"
+                    },
+                    "U1UZj": {
+                      "content": "1 tbsp"
+                    }
+                  }
+                },
+                {
+                  "type": "frame",
+                  "id": "w0I2Br",
+                  "x": 20,
+                  "y": 256,
+                  "name": "Divider",
+                  "width": 470,
+                  "height": 1,
+                  "fill": "$border",
+                  "layout": "none"
+                },
+                {
+                  "id": "C7BJqj",
+                  "type": "ref",
+                  "ref": "qFw2l",
+                  "name": "Parmesan, grated",
+                  "width": 470,
+                  "height": 48,
+                  "x": 20,
+                  "y": 256,
+                  "descendants": {
+                    "N64q4a": {
+                      "content": "Parmesan, grated"
+                    },
+                    "U1UZj": {
+                      "content": "20 g"
+                    }
+                  }
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "YtvZf",
+              "x": 604,
+              "y": 640,
+              "name": "How to make it",
+              "fill": "$text",
+              "fontFamily": "$font-heading",
+              "fontSize": "$type-h2",
+              "fontWeight": "800",
+              "content": "How to make it"
+            },
+            {
+              "type": "frame",
+              "id": "oDwMv",
+              "x": 604,
+              "y": 700,
+              "name": "Step 1",
+              "width": 32,
+              "height": 32,
+              "fill": "$secondary",
+              "cornerRadius": 16,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "kBn6U",
+                  "name": "1",
+                  "fill": "$on-primary",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-body",
+                  "fontWeight": "800",
+                  "content": "1"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "xrwvk",
+              "x": 652,
+              "y": 699,
+              "name": "Cook the penne in salted water until al dente. Reserve 60 ml of pasta water, then drain.",
+              "width": 498,
+              "fill": "$text",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-reading",
+              "fontWeight": "400",
+              "lineHeight": "$reading-leading",
+              "content": "Cook the penne in salted water until al dente. Reserve 60 ml of pasta water, then drain.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "a35UTL",
+              "x": 604,
+              "y": 778,
+              "name": "Step 2",
+              "width": 32,
+              "height": 32,
+              "fill": "$secondary",
+              "cornerRadius": 16,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "EuQyT",
+                  "name": "2",
+                  "fill": "$on-primary",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-body",
+                  "fontWeight": "800",
+                  "content": "2"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "OBl0n",
+              "x": 652,
+              "y": 777,
+              "name": "Warm the garlic in olive oil for 1 minute. Add the tomatoes and simmer for 10 minutes.",
+              "width": 498,
+              "fill": "$text",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-reading",
+              "fontWeight": "400",
+              "lineHeight": "$reading-leading",
+              "content": "Warm the garlic in olive oil for 1 minute. Add the tomatoes and simmer for 10 minutes.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "ruozB",
+              "x": 604,
+              "y": 856,
+              "name": "Step 3",
+              "width": 32,
+              "height": 32,
+              "fill": "$secondary",
+              "cornerRadius": 16,
+              "justifyContent": "center",
+              "alignItems": "center",
+              "children": [
+                {
+                  "type": "text",
+                  "id": "UkQic",
+                  "name": "3",
+                  "fill": "$on-primary",
+                  "fontFamily": "$font-body",
+                  "fontSize": "$type-body",
+                  "fontWeight": "800",
+                  "content": "3"
+                }
+              ]
+            },
+            {
+              "type": "text",
+              "id": "qLhWL",
+              "x": 652,
+              "y": 855,
+              "name": "Toss the penne with the sauce and a splash of pasta water. Finish with Parmesan.",
+              "width": 498,
+              "fill": "$text",
+              "fontFamily": "$font-body",
+              "fontSize": "$type-reading",
+              "fontWeight": "400",
+              "lineHeight": "$reading-leading",
+              "content": "Toss the penne with the sauce and a splash of pasta water. Finish with Parmesan.",
+              "textGrowth": "fixed-width"
+            },
+            {
+              "type": "frame",
+              "id": "DpEu3",
+              "x": 604,
+              "y": 448,
+              "name": "Frame 1",
+              "gap": 41,
+              "children": [
+                {
+                  "id": "CUm41",
+                  "type": "ref",
+                  "ref": "x:GqiBf",
+                  "flipX": false,
+                  "flipY": false,
+                  "width": 175,
+                  "height": 48,
+                  "layout": "none",
+                  "layoutPosition": "auto"
+                },
+                {
+                  "type": "frame",
+                  "id": "HIZoC",
+                  "name": "Save recipe",
+                  "width": 129,
+                  "height": 48,
+                  "stroke": "$border",
+                  "strokeWidth": 1,
+                  "fill": "$surface",
+                  "cornerRadius": "$radius-control",
+                  "layout": "none",
+                  "children": [
+                    {
+                      "type": "icon",
+                      "id": "UkvVW",
+                      "x": 24,
+                      "y": 14,
+                      "name": "heart",
+                      "width": 20,
+                      "height": 20,
+                      "library": "phosphor",
+                      "icon": "heart",
+                      "fill": "$text"
+                    },
+                    {
+                      "type": "text",
+                      "id": "f4Pb8B",
+                      "x": 56,
+                      "y": 13,
+                      "name": "Save",
+                      "fill": "$text",
+                      "fontFamily": "$font-body",
+                      "fontSize": "$type-body",
+                      "fontWeight": "700",
+                      "content": "Save"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "fjV6T",
+          "type": "ref",
+          "ref": "qFw2l",
+          "x": 2496,
+          "y": 0
+        },
+        {
+          "id": "pnZ8F",
+          "type": "ref",
+          "ref": "qFw2l",
+          "x": 3006,
+          "y": 0
+        },
+        {
+          "id": "v3zI7y",
+          "type": "ref",
+          "ref": "qFw2l",
+          "x": 3516,
+          "y": 0
+        },
+        {
+          "id": "O74zJq",
+          "type": "ref",
+          "ref": "H2p9C",
+          "x": 4026,
+          "y": 0
+        },
+        {
+          "id": "aorwY",
+          "type": "ref",
+          "ref": "H2p9C",
+          "x": 4260,
+          "y": 0
+        },
+        {
+          "id": "QPKCj",
+          "type": "ref",
+          "ref": "H2p9C",
+          "x": 4494,
+          "y": 0
+        },
+        {
+          "id": "Wk5IO",
+          "type": "ref",
+          "ref": "H2p9C",
+          "x": 4728,
+          "y": 0
+        },
+        {
+          "id": "DIMmg",
+          "type": "ref",
+          "ref": "H2p9C",
+          "x": 4962,
+          "y": 0
+        },
+        {
+          "id": "kcEJD",
+          "type": "ref",
+          "ref": "x:GqiBf",
+          "x": 5196,
+          "y": 0
+        },
+        {
+          "id": "y8glx",
+          "type": "ref",
+          "ref": "x:pyYB8",
+          "x": 5321,
+          "y": 0
+        }
+      ]
+    }
+  ],
+  "themes": {
+    "mode": [
+      "Light",
+      "Warm Dark"
+    ]
+  },
+  "variables": {
+    "canvas": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFAF0",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#1C1410",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "surface": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFFFFF",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#2A1E18",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "raised": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFF3EB",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#382820",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FF7939",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#FF905C",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "secondary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#FFD166",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#FFDA85",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "success": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#4A7C59",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#86C995",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "error": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#D64535",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#FF8275",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "text": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#2C1810",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#FFF5EB",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "muted": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#6B5344",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#D4BBAA",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "border": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#E8DDD4",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#503B30",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "on-primary": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#2C1810",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#2C1810",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "focus": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#A6390B",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#FFAB80",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "shadow": {
+      "type": "color",
+      "value": [
+        {
+          "value": "#44231114",
+          "theme": {
+            "mode": "Light"
+          }
+        },
+        {
+          "value": "#10090452",
+          "theme": {
+            "mode": "Warm Dark"
+          }
+        }
+      ]
+    },
+    "type-display": {
+      "type": "number",
+      "value": 40
+    },
+    "type-h1": {
+      "type": "number",
+      "value": 32
+    },
+    "type-h2": {
+      "type": "number",
+      "value": 24
+    },
+    "type-h3": {
+      "type": "number",
+      "value": 20
+    },
+    "type-reading": {
+      "type": "number",
+      "value": 18
+    },
+    "type-body": {
+      "type": "number",
+      "value": 16
+    },
+    "type-small": {
+      "type": "number",
+      "value": 14
+    },
+    "type-label": {
+      "type": "number",
+      "value": 14
+    },
+    "type-caption": {
+      "type": "number",
+      "value": 12
+    },
+    "font-heading": {
+      "type": "string",
+      "value": "Nunito"
+    },
+    "font-body": {
+      "type": "string",
+      "value": "Nunito Sans"
+    },
+    "font-heading-tc": {
+      "type": "string",
+      "value": "Huninn"
+    },
+    "font-body-tc": {
+      "type": "string",
+      "value": "Noto Sans TC"
+    },
+    "space-unit": {
+      "type": "number",
+      "value": 4
+    },
+    "space-gap": {
+      "type": "number",
+      "value": 16
+    },
+    "space-card": {
+      "type": "number",
+      "value": 20
+    },
+    "space-section": {
+      "type": "number",
+      "value": 40
+    },
+    "page-mobile": {
+      "type": "number",
+      "value": 20
+    },
+    "page-desktop": {
+      "type": "number",
+      "value": 40
+    },
+    "control-height": {
+      "type": "number",
+      "value": 48
+    },
+    "radius-control": {
+      "type": "number",
+      "value": 12
+    },
+    "radius-image": {
+      "type": "number",
+      "value": 16
+    },
+    "radius-card": {
+      "type": "number",
+      "value": 20
+    },
+    "icon-inline": {
+      "type": "number",
+      "value": 16
+    },
+    "icon-control": {
+      "type": "number",
+      "value": 20
+    },
+    "icon-nav": {
+      "type": "number",
+      "value": 24
+    },
+    "icon-feature": {
+      "type": "number",
+      "value": 32
+    },
+    "icon-empty": {
+      "type": "number",
+      "value": 48
+    },
+    "motion-fast-ms": {
+      "type": "number",
+      "value": 150
+    },
+    "motion-base-ms": {
+      "type": "number",
+      "value": 200
+    },
+    "motion-slow-ms": {
+      "type": "number",
+      "value": 250
+    },
+    "reading-leading": {
+      "type": "number",
+      "value": 1.6
+    },
+    "shadow-y": {
+      "type": "number",
+      "value": 6
+    },
+    "shadow-blur": {
+      "type": "number",
+      "value": 24
+    }
+  },
+  "imports": {
+    "x": "Warm-cozy.lib.pen"
+  },
+  "fileToken": "3a83d740-0a03-4558-8877-b909b0712165"
+}
